@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Coffee",
+    "amount": 60.0
+  },
+  {
+    "name": "Snacks",
+    "amount": 120.0
+  },
+  {
+    "name": "Ice cream",
+    "amount": 40.0
+  }
+]
